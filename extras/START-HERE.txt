@@ -1,4 +1,4 @@
-B760M Tahoe Kit 1.0.0   |   输出目录使用说明
+B760M Tahoe Kit 1.1.0   |   输出目录使用说明
 
 先检查机型，再决定是否试用。本目录含本机私有身份，请勿公开上传。
 项目 https://github.com/superman2003/b760m-12600kf-rtx5060-tahoe
@@ -26,6 +26,7 @@ Tools/1401-Windows-3.4.1.zip    原厂 Windows 包和相邻的签名。仅在需
 NullMoth/                         包含 1401 Mac 端、3.4.1 驱动包、HeliPort 1.5.0 和原版辅助脚本。完整模式额外提供英伟达 .run 固件来源包，把它保留在此目录中。无需在 Windows 中运行它。不要直接运行恢复环境或第三方安装脚本来试验功能。
 Sources/                          完整模式的固定源码、开发依赖与无线构建包。额外组件的来源及散列见仓库 assets/sources.json 和 assets/files.json。
 Check-03.command                  macOS 本地检查。终端输入 /bin/sh 和空格，拖入此文件。加 --network 进行联网和隔空播放服务发现。脚本不发送文件。
+WiFi.command                      03 的原生 Wi-Fi 列表全空时使用。仅适用于 25G429、Darwin 25.6.0、ForbiddenItlwm 和无线 en0。先用 /bin/bash WiFi.command --check 只读检查，再用 /bin/bash WiFi.command 按提示关开一次。已经连上就不用运行。在新网络位置试连可能暂时影响原有代理和其他服务，仅在需要时输入 L。用 --restore 切回原位置。
 Tahoe-Memory-Lab/                 v1.2.0 本机内存工具，优先用 start.command 只读观察。具体说明见该目录 README.md。
 SHA256SUMS.txt                    生成时对本地输出文件计算的校验清单。
 

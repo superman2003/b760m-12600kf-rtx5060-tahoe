@@ -11,7 +11,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-RELEASE = "B760M-Tahoe-Kit-1.0.0"
+RELEASE = "B760M-Tahoe-Kit-1.1.0"
 WIRELESS = "AX201-25G429-PR176-source-and-kexts.zip"
 TARGETS = {"windows": "tahoe-kit.exe", "darwin": "tahoe-kit-mac", "linux": "tahoe-kit-linux"}
 
@@ -39,7 +39,9 @@ def build(destination, wifi):
                             "-o", str(exe), "."], cwd=ROOT, check=True, env=env)
             items[filename] = exe
         for name in ("README.md", "LICENSE", "THIRD_PARTY.md", "docs/hardware.md",
-                     "docs/wireless-source.md", "docs/guide.md", "docs/english.md",
+                     "docs/wireless-source.md", "docs/wifi-recovery.md", "docs/build.md",
+                     "docs/guide.md", "docs/english.md",
+                     "extras/WiFi.command", "extras/Check-03.command",
                      "assets/files.json", "assets/sources.json"):
             items[name] = ROOT / name
         for folder in ("licenses", "launchers"):

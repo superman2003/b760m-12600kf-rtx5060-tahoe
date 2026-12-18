@@ -2,7 +2,9 @@
 
 ## 1. 选择入口
 
-下载 [Releases](https://github.com/superman2003/b760m-12600kf-rtx5060-tahoe/releases/latest) 中的 `B760M-Tahoe-Kit-1.0.0.zip`，解压到有写权限的新文件夹，建议预留 3 GiB。请不要直接在压缩包预览窗口中启动。
+下载 [Releases](https://github.com/superman2003/b760m-12600kf-rtx5060-tahoe/releases/latest) 中的 `B760M-Tahoe-Kit-1.1.0.zip`，解压到有写权限的新文件夹，建议预留 3 GiB。请不要直接在压缩包预览窗口中启动。
+
+已装 03 并遇到 Wi-Fi 搜不到网络时，可直接使用压缩包内的 `extras/WiFi.command`。参阅[离线恢复和撤销步骤](wifi-recovery.md)，无需运行生成器。若已生成 Output，两支无线脚本也在该输出目录的顶层。
 
 | 当前系统 | 启动方式 |
 |---|---|
@@ -53,6 +55,7 @@ macOS 和 Linux 分别使用 `./tahoe-kit-mac`、`./tahoe-kit-linux`，参数相
 
 | 情况 | 处理 |
 |---|---|
+| 03 能打开 Wi-Fi 但网络列表为空 | 退出 HeliPort，先检查[无线接口、扫描计数及网络位置](wifi-recovery.md)。原配置正常时无需操作 |
 | 代理不可用 | 取消 7890 选项，或确认本地 HTTP 代理端口。该参数仅对生成器这次进程有效 |
 | 下载超时 | 在同一缓存目录重试；服务器允许范围请求时从已有 `.part` 接着传 |
 | 缓存散列不符合 | 将有问题的文件移出 Cache，按 [sources.json](../assets/sources.json) 的发行地址与校验值重取。勿关闭校验 |

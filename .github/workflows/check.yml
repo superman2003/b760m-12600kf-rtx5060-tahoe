@@ -34,6 +34,15 @@ jobs:
           set -eu
           go test -count=1 .
           go vet .
+      - name: Simulate Wi-Fi recovery and network location rollback
+        shell: bash
+        run: |
+          set -eu
+          if [ "$RUNNER_OS" = Windows ]; then
+            python -X utf8 tests/wifi_test.py
+          else
+            python3 tests/wifi_test.py
+          fi
       - name: Verify release builder on a temporary filesystem
         if: ${{ inputs.build_efi }}
         shell: bash
@@ -46,6 +55,8 @@ jobs:
           go build -trimpath -buildvcs=false -o "$exe" .
           "$exe" -accept -out out
           "$exe" -verify out
+          cmp extras/WiFi.command out/WiFi.command
+          cmp extras/Check-03.command out/Check-03.command
           "$exe" -accept -offline -out Output-again -reuse "out/Profiles/01-HeliPort/EFI/OC/config.plist"
           cmp out/Profiles/03-AX201-25G429-PR176/EFI/OC/config.plist Output-again/Profiles/03-AX201-25G429-PR176/EFI/OC/config.plist
           printf 'damage' > "Output-again/Profiles/02-Native-WiFi/EFI/OC/OpenCore.efi"

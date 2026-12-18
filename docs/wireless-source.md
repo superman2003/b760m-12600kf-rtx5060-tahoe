@@ -22,6 +22,6 @@ python3 tools/build.py --target tahoe --out build
 python3 tools/build_btleadv.py --target tahoe --tree ../headers --out build/btleadv
 ```
 
-重新编译仅供开发和验证。套件始终要求锁定的构建产物，未知版本不会自动混用。03 在配置中限定 Darwin 25.6.0，目标构建 25G429。两个扩展均为未签名的实验版本。这一配置的产物已在参考机写入，实际引导、连接稳定性、睡眠唤醒、隔空投送和隔空播放仍需分别验证。
+重新编译仅供开发和验证。套件始终要求锁定的构建产物，未知版本不会自动混用。03 在配置中限定 Darwin 25.6.0，目标构建 25G429。两个扩展均为未签名的实验版本。已在参考机确认引导和驱动注入，遇到过[无线扫描失败](wifi-recovery.md)。连接稳定性、睡眠唤醒、隔空投送和隔空播放仍需分别验证。
 
 Wi-Fi 扩展与旧 itlwm 互斥，BTLEAdvFixup 与 IntelBTPatcher 互斥。不要改变驱动组合来跳过构建检查。涉及 macOS 更新时，先用 01 恢复并确认可以正常启动，再按上游对应版本的说明操作。

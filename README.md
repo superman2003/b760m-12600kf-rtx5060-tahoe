@@ -4,7 +4,9 @@
 
 把这台参考机的 1401、OpenCore、显卡与无线配置复现成三套可独立校验的 EFI。工具在本地生成新身份，保留原机的驱动版本和加载顺序。**当前参考机写入的是 03，首次试用请从 01 开始。**
 
-**[下载完整工具包](https://github.com/superman2003/b760m-12600kf-rtx5060-tahoe/releases/download/v1.0.0/B760M-Tahoe-Kit-1.0.0.zip)** · [全部发行附件与校验值](https://github.com/superman2003/b760m-12600kf-rtx5060-tahoe/releases/latest) · [详细使用与回退](docs/guide.md) · [硬件清单](docs/hardware.md) · [English](docs/english.md)
+**[下载完整工具包 1.1.0](https://github.com/superman2003/b760m-12600kf-rtx5060-tahoe/releases/download/v1.1.0/B760M-Tahoe-Kit-1.1.0.zip)** · [全部附件与校验值](https://github.com/superman2003/b760m-12600kf-rtx5060-tahoe/releases/latest) · [使用与回退](docs/guide.md) · [硬件清单](docs/hardware.md) · [English](docs/english.md)
+
+**已装 03，Wi-Fi 能打开但列表全空？** 可以[单独下载 WiFi.command](https://github.com/superman2003/b760m-12600kf-rtx5060-tahoe/releases/download/v1.1.0/WiFi.command)，无需重装 EFI。进入 macOS 后按[离线恢复指南](docs/wifi-recovery.md)检查并重启一次无线电。1.1.0 的三套 EFI 和驱动与 1.0.0 相同。
 
 > **先读风险。** 这是非商业硬件实验项目。配置继承参考机的 DEBUG 引导、降低的系统完整性与启动安全配置和未签名扩展。请勿在生产机或有敏感数据的机器上直接使用。Apple 的 [Tahoe 许可](https://www.apple.com/legal/sla/docs/macOSTahoe.pdf) 限制 macOS 在 Apple 品牌设备上使用。请先确认使用环境、设备和各组件的授权。项目不提供 macOS 安装镜像。
 
@@ -24,7 +26,7 @@
 | 引导与主板 | OpenCore 1.0.9 DEBUG，6 张 SSDT 及 [ASL 源码](acpi-source/)，VirtualSMC 1.3.9-nm29 |
 | 显卡与音频 | NullMoth NVIDIA 3.4.1，内含 NMXAudio。完整版获取 NVIDIA 620.70.06 固件来源包 |
 | 无线与蓝牙 | 三种配置和 [PR #176 构建说明](docs/wireless-source.md)，保留原始 01 组合用于回退 |
-| 实测工具 | 只读无线检查脚本、[Tahoe Memory Lab 1.2.0](extras/Tahoe-Memory-Lab/) 与 Windows 参照工具 |
+| 实测工具 | [只读无线检查](extras/Check-03.command)、[原生 Wi-Fi 恢复](extras/WiFi.command)、[Tahoe Memory Lab 1.2.0](extras/Tahoe-Memory-Lab/) 与 Windows 参照工具 |
 | 开发资料 | 完整版的 `Sources/` 和下方固定源码子模块，含对应的无线构建脚本 |
 
 ## 选哪个 EFI
@@ -33,7 +35,7 @@
 |---|---|---|
 | `Profiles/01-HeliPort` | itlwm 2.3.0 + HeliPort 1.5.0 | 参考机先前能启动的组合 |
 | `Profiles/02-Native-WiFi` | 原生 Wi-Fi 菜单试用，保留原蓝牙组合 | 只作对照 |
-| `Profiles/03-AX201-25G429-PR176` | 本机编译的 ForbiddenItlwm + BTLEAdvFixup | 已写入参考机独立 EFI 并读回核验，真机无线、AirDrop 与 AirPlay 尚待验证 |
+| `Profiles/03-AX201-25G429-PR176` | 本机编译的 ForbiddenItlwm + BTLEAdvFixup | 参考机已启动，曾出现无线列表全空。长期稳定性、AirDrop 与 AirPlay 需分别验证 |
 
 每次只用一套，不要叠加。已有自己的完整备份与独立启动路径后，先用单独测试介质。不要覆盖 Windows 引导。01 是参考机的基线配置，不能代替另一台机器原有的备份。请在更新系统前阅读 [兼容性说明](docs/hardware.md)。
 

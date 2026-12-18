@@ -25,7 +25,7 @@
 |---|---|---|
 | 01-HeliPort | itlwm 2.3.0、IntelBTPatcher、IntelBluetoothFirmware、BlueToolFixup | 上一套可启动的参考配置。无线通过 HeliPort 1.5.0 管理，macOS 记录为 Ethernet |
 | 02-Native-WiFi | ForbiddenItlwm 0.7.0-beta.4，保留 01 蓝牙组合 | 仅试用原生菜单，未启用实验性蓝牙增强 |
-| 03-AX201-25G429-PR176 | ForbiddenItlwm 与 BTLEAdvFixup 均使用 PR #176 本机构建，保留 IntelBluetoothFirmware、BlueToolFixup | 原机已写入并读回核验。实际启动、无线连接、双向隔空投送、隔空播放、睡眠唤醒仍需验证 |
+| 03-AX201-25G429-PR176 | ForbiddenItlwm 与 BTLEAdvFixup 均使用 PR #176 本机构建，保留 IntelBluetoothFirmware、BlueToolFixup | 参考机已启动 macOS，曾出现 [Wi-Fi 打开后列表全空](wifi-recovery.md)。连接稳定性、双向隔空投送、隔空播放和睡眠唤醒仍需分别验证 |
 
 02 和 03 都保留旧驱动文件，但只启用一套 Intel 无线驱动。03 中 IntelBTPatcher 已停用。实验版蓝牙插件与该补丁不能同时加载。03 的两个实验性扩展最小和最大内核版本都限制为 25.6.0。相同的 macOS 版本号可能有不同构建号，升级前请重新确认。
 

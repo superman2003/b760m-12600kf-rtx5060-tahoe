@@ -36,6 +36,11 @@
 *.p12
 .env*
 **/private/
+**/AX201-WiFi/
+**/AX201-Rollback/
+location-before
+location-restored-*
+Report-????????-??????-*
 *.tsv
 .DS_Store
 ._*

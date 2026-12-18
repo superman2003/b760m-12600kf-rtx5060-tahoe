@@ -20,7 +20,7 @@ import (
 //go:embed assets/acpi/*.aml assets/profiles/*.template.plist assets/files.json assets/sources.json extras licenses
 var resources embed.FS
 
-const version = "1.0.0"
+const version = "1.1.0"
 
 var ids = map[string]string{"1": "01-HeliPort", "2": "02-Native-WiFi", "3": "03-AX201-25G429-PR176"}
 
