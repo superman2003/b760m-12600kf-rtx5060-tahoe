@@ -1,0 +1,256 @@
+[
+  {
+    "name": "1401-Windows-3.4.1.zip",
+    "bytes": 216637407,
+    "sha256": "b7d029afd41fb7f82e1b1310b664053f8a77145c6bdc636b27018f4adc4f7045",
+    "urls": [
+      "https://github.com/nullmoth/1401/releases/download/v3.4.1/1401-Windows-3.4.1.zip"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "1401-Windows-3.4.1.zip.bsig",
+    "bytes": 89,
+    "sha256": "198d8638bc3aa1520dc9d71dbbc82d8ae1ab635888d11781e1c7c229d0f3f3df",
+    "urls": [
+      "https://github.com/nullmoth/1401/releases/download/v3.4.1/1401-Windows-3.4.1.zip.bsig"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "1401-Windows-3.4.1.zip.sig",
+    "bytes": 89,
+    "sha256": "cb53f9d65cf4a3dfbce892e8641cca29463d702cc7043aa0fa9dccf5e9240495",
+    "urls": [
+      "https://github.com/nullmoth/1401/releases/download/v3.4.1/1401-Windows-3.4.1.zip.sig"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "AX201-25G429-PR176-source-and-kexts.zip",
+    "bytes": 33662223,
+    "sha256": "c361bd5187b081b666be688cc339a0ea7de7d6ed9c460d74d3e3a80ad9d769bf",
+    "urls": [
+      "https://github.com/superman2003/b760m-12600kf-rtx5060-tahoe/releases/download/v1.0.0/AX201-25G429-PR176-source-and-kexts.zip"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "BrcmPatchRAM-2.7.3-RELEASE.zip",
+    "bytes": 5422645,
+    "sha256": "71a4bdf9d0804f16f4f9a35f5b67288cd680eda44e4347cd60640f2e422299ea",
+    "urls": [
+      "https://github.com/dortania/build-repo/releases/download/BrcmPatchRAM-6538902/BrcmPatchRAM-2.7.3-RELEASE.zip",
+      "https://nullmothsystems.com/mirror/71a4bdf9d0804f16f4f9a35f5b67288cd680eda44e4347cd60640f2e422299ea"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "CpuTopologyRebuild-2.0.2-RELEASE.zip",
+    "bytes": 51767,
+    "sha256": "c25d07464d2c9adf120dbf13a50321ff1bdb273290a5e82235eef4740db7b911",
+    "urls": [
+      "https://github.com/b00t0x/CpuTopologyRebuild/releases/download/2.0.2/CpuTopologyRebuild-2.0.2-RELEASE.zip",
+      "https://nullmothsystems.com/mirror/c25d07464d2c9adf120dbf13a50321ff1bdb273290a5e82235eef4740db7b911"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "ForbiddenItlwm-0.7.0-beta.4-Tahoe.zip",
+    "bytes": 15317653,
+    "sha256": "62e6d50abc433e9ae453fc309e046ff63b8cce9452dada64915daddb5ce03fa8",
+    "urls": [
+      "https://github.com/retropineaple/ForbiddenItlwm/releases/download/v0.7.0-beta.4/ForbiddenItlwm-0.7.0-beta.4-Tahoe.zip"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "HeliPort.dmg",
+    "bytes": 8601948,
+    "sha256": "49cbe7abea742a3c662a836f14c05b79b3e6e6577c897b57101f5bd0a086eec8",
+    "urls": [
+      "https://github.com/OpenIntelWireless/HeliPort/releases/download/v1.5.0/HeliPort.dmg"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "IntelBluetoothFirmware-2.5.0-RELEASE.zip",
+    "bytes": 11428635,
+    "sha256": "53a81964a2f7c2a20c885b8f327b4d427174f322c0094462df33eac8ecdc7ba1",
+    "urls": [
+      "https://github.com/dortania/build-repo/releases/download/IntelBluetoothFirmware-a414375/IntelBluetoothFirmware-2.5.0-RELEASE.zip",
+      "https://nullmothsystems.com/mirror/53a81964a2f7c2a20c885b8f327b4d427174f322c0094462df33eac8ecdc7ba1"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "Lilu-1.7.2-DEBUG.zip",
+    "bytes": 376843,
+    "sha256": "e95df95d82e8b151047abf359ecd9c853755c59293e19dfcc3907da8fbd8cf89",
+    "urls": [
+      "https://github.com/acidanthera/Lilu/releases/download/1.7.2/Lilu-1.7.2-DEBUG.zip"
+    ],
+    "group": "source"
+  },
+  {
+    "name": "Lilu-1.7.3-RELEASE.zip",
+    "bytes": 760006,
+    "sha256": "261aebb9dc83adb6515c96405653f53c3c50b09c89babdb91fb41f7b33a1cd2a",
+    "urls": [
+      "https://github.com/dortania/build-repo/releases/download/Lilu-0515f40/Lilu-1.7.3-RELEASE.zip",
+      "https://nullmothsystems.com/mirror/261aebb9dc83adb6515c96405653f53c3c50b09c89babdb91fb41f7b33a1cd2a"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "NVIDIA-Linux-x86_64-620.70.06.run",
+    "bytes": 549763565,
+    "sha256": "29118e3abd08c07559bcca3d9c76238d039490af0362a2e5bcfcbe7204afd4b1",
+    "urls": [
+      "https://download.nvidia.com/XFree86/Linux-x86_64/620.70.06/NVIDIA-Linux-x86_64-620.70.06.run"
+    ],
+    "group": "firmware"
+  },
+  {
+    "name": "NVMeFix-1.1.4-RELEASE.zip",
+    "bytes": 104815,
+    "sha256": "8c0c9b83f6f36db59a963ab91205a5d26aa9b368736b3b885ee8fa9ad90f6e9e",
+    "urls": [
+      "https://github.com/dortania/build-repo/releases/download/NVMeFix-4862220/NVMeFix-1.1.4-RELEASE.zip",
+      "https://nullmothsystems.com/mirror/8c0c9b83f6f36db59a963ab91205a5d26aa9b368736b3b885ee8fa9ad90f6e9e"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "OpenCore-1.0.9-DEBUG.zip",
+    "bytes": 11837993,
+    "sha256": "68ac1c968de5122a815cd6f320c7fa6e85cf18002bf7a5499c2d2b0a9bd562ac",
+    "urls": [
+      "https://github.com/dortania/build-repo/releases/download/OpenCorePkg-6d8490d/OpenCore-1.0.9-DEBUG.zip",
+      "https://nullmothsystems.com/mirror/68ac1c968de5122a815cd6f320c7fa6e85cf18002bf7a5499c2d2b0a9bd562ac"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "RealtekRTL8111-V2.4.2.zip",
+    "bytes": 301740,
+    "sha256": "fa2a6a8435b4f7211fb503e30a2966017cf050c09e839a13e79c4a8a9cd2a8ba",
+    "urls": [
+      "https://github.com/Mieze/RTL8111_driver_for_OS_X/releases/download/2.4.2/RealtekRTL8111-V2.4.2.zip",
+      "https://nullmothsystems.com/mirror/fa2a6a8435b4f7211fb503e30a2966017cf050c09e839a13e79c4a8a9cd2a8ba"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "RestrictEvents-1.1.7-RELEASE.zip",
+    "bytes": 106738,
+    "sha256": "e5a8c15adeba9251be2709899214fe7fd847f6d38fca6c09adb65e9b2af64f0a",
+    "urls": [
+      "https://github.com/dortania/build-repo/releases/download/RestrictEvents-9265e78/RestrictEvents-1.1.7-RELEASE.zip",
+      "https://nullmothsystems.com/mirror/e5a8c15adeba9251be2709899214fe7fd847f6d38fca6c09adb65e9b2af64f0a"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "USBToolBox-1.2.0-RELEASE.zip",
+    "bytes": 60756,
+    "sha256": "c315a3a5acfd496dd97d0d19b4fbd1d487103d2fd541c5651583d4c9cebcfe07",
+    "urls": [
+      "https://github.com/USBToolBox/kext/releases/download/1.2.0/USBToolBox-1.2.0-RELEASE.zip"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "WhateverGreen-1.7.2-RELEASE.zip",
+    "bytes": 553515,
+    "sha256": "59a1fe3d64b2e57925c806985c88bb69ce0a6bbeea5980ca11551b0e7ddf55b9",
+    "urls": [
+      "https://github.com/dortania/build-repo/releases/download/WhateverGreen-093e76f/WhateverGreen-1.7.2-RELEASE.zip",
+      "https://nullmothsystems.com/mirror/59a1fe3d64b2e57925c806985c88bb69ce0a6bbeea5980ca11551b0e7ddf55b9"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "XHCI-unsupported.kext.zip",
+    "bytes": 1159,
+    "sha256": "c54279175c7a01c26eb361f4ac54ad4778f351fb57bc0f7247dc7fa7a46dff1d",
+    "urls": [
+      "https://github.com/daliansky/OS-X-USB-Inject-All/releases/download/v0.8.0/XHCI-unsupported.kext.zip",
+      "https://nullmothsystems.com/mirror/c54279175c7a01c26eb361f4ac54ad4778f351fb57bc0f7247dc7fa7a46dff1d"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "amfi-pinned.zip",
+    "bytes": 191154,
+    "sha256": "07b266145906db41f4b13a7938fbb173ea28888cc1fa65f84417f8820adc961e",
+    "urls": [
+      "https://raw.githubusercontent.com/dortania/OpenCore-Legacy-Patcher/410815b2efe6a3301652bc8b741b60dd5e09f387/payloads/Kexts/Acidanthera/AMFIPass-v1.4.1-RELEASE.zip"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "itlwm-v2.3.0-51543d6.zip",
+    "bytes": 15063752,
+    "sha256": "a1d1425cabb11ce600c3a357131505b00c291f81b883aac2f1fb2ceb40a6b068",
+    "urls": [
+      "https://github.com/DexterSLamb/itlwm/releases/download/v2.3.0/itlwm-v2.3.0-51543d6.zip",
+      "https://nullmothsystems.com/mirror/a1d1425cabb11ce600c3a357131505b00c291f81b883aac2f1fb2ceb40a6b068"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "kernel-sdk.zip",
+    "bytes": 4007958,
+    "sha256": "f028466e8a18cae2e95724152f915a44afc6352a8a80ae3d85567c55b6c1d60d",
+    "urls": [
+      "https://codeload.github.com/acidanthera/MacKernelSDK/zip/3f750085caa17ec3a7880f11c11bf4f48cd6a164"
+    ],
+    "group": "source"
+  },
+  {
+    "name": "nm-smc.zip",
+    "bytes": 155266,
+    "sha256": "7ec44e7e2651df42bb8864a8d6d3318512c84ee9f826f44e162bee96d088ece7",
+    "urls": [
+      "https://nullmothsystems.com/mirror/7ec44e7e2651df42bb8864a8d6d3318512c84ee9f826f44e162bee96d088ece7"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "nm1401-pinned.zip",
+    "bytes": 7534023,
+    "sha256": "530102bd21b45c5090e3e2e15d7aa7c047e3232a059e8764bf89e41553fa2d20",
+    "urls": [
+      "https://codeload.github.com/nullmoth/1401/zip/3742afa2d7e4cd07334dcb7f82641ed33e2d46f4"
+    ],
+    "group": "source"
+  },
+  {
+    "name": "oc-pinned.zip",
+    "bytes": 8295489,
+    "sha256": "174f77fe82168e8eb1a15cd56b788b85fcd4ad073972b2a90489055575a774e1",
+    "urls": [
+      "https://codeload.github.com/acidanthera/OcBinaryData/zip/c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7"
+    ],
+    "group": "base"
+  },
+  {
+    "name": "openCoreSrc.zip",
+    "bytes": 20239797,
+    "sha256": "194638d73c439cdd6cf1846ccdafca48fb954e715387b78f6635a214f03ac380",
+    "urls": [
+      "https://codeload.github.com/acidanthera/OpenCorePkg/zip/6d8490d3236ad27d5b39063e0ebb55a79272d7a4"
+    ],
+    "group": "source"
+  },
+  {
+    "name": "sourceGpu.zip",
+    "bytes": 8641363,
+    "sha256": "c2943bbc6780f5f06216c94c70528baac686bd2c4711b81e16088b45f9f036eb",
+    "urls": [
+      "https://codeload.github.com/nullmoth/nvidia-macos-driver/zip/f2ca179bedcfb96eeff35aec2947648a434850c2"
+    ],
+    "group": "source"
+  }
+]

@@ -1,0 +1,15 @@
+[submodule "upstream/1401"]
+	path = upstream/1401
+	url = https://github.com/nullmoth/1401.git
+[submodule "upstream/nvidia-macos-driver"]
+	path = upstream/nvidia-macos-driver
+	url = https://github.com/nullmoth/nvidia-macos-driver.git
+[submodule "upstream/OpenCorePkg"]
+	path = upstream/OpenCorePkg
+	url = https://github.com/acidanthera/OpenCorePkg.git
+[submodule "upstream/ForbiddenItlwm"]
+	path = upstream/ForbiddenItlwm
+	url = https://github.com/retropineaple/ForbiddenItlwm.git
+[submodule "upstream/MacKernelSDK"]
+	path = upstream/MacKernelSDK
+	url = https://github.com/acidanthera/MacKernelSDK.git

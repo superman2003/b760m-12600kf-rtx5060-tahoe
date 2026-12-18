@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.aml binary
+*.cmd text eol=crlf
+*.ps1 text eol=lf
+*.command text eol=lf
+*.sh text eol=lf
+*.go text eol=lf
+*.plist text eol=lf
+licenses/** -text
